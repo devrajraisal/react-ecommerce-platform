@@ -1,5 +1,7 @@
 # ShopEase
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-16A34A?logo=googlechrome&logoColor=white)](https://devrajraisal.github.io/react-ecommerce-platform/) ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black) ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?logo=redux&logoColor=white) ![React Router](https://img.shields.io/badge/React%20Router-7-CA4245?logo=reactrouter&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
+
 **Live demo:** https://devrajraisal.github.io/react-ecommerce-platform/
 
 A demo e-commerce storefront built with React, Redux Toolkit, and React Router. Browse a small catalog, search and filter it, open product pages, save items to a wishlist, and manage a cart with shipping and totals.
@@ -88,3 +90,8 @@ The first version of this project was a single HTML file. It is kept in the `leg
 ## License
 
 MIT. See the `LICENSE` file.
+
+---
+
+**Built by [Devraj Raisal](https://devrajraisal.dev)** — Frontend Developer & React Specialist
+[LinkedIn](https://www.linkedin.com/in/devraj-raisal-208b53288) · [GitHub](https://github.com/devrajraisal) · [Portfolio](https://devrajraisal.dev)
