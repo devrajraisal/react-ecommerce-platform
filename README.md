@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.svg" alt="ShopEase banner" width="100%"></p>
+
 # ShopEase
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-16A34A?logo=googlechrome&logoColor=white)](https://devrajraisal.github.io/react-ecommerce-platform/) ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black) ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?logo=redux&logoColor=white) ![React Router](https://img.shields.io/badge/React%20Router-7-CA4245?logo=reactrouter&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
@@ -7,6 +9,11 @@
 A demo e-commerce storefront built with React, Redux Toolkit, and React Router. Browse a small catalog, search and filter it, open product pages, save items to a wishlist, and manage a cart with shipping and totals.
 
 This is a front end portfolio project. There is no backend, no real payment, and no real inventory. The checkout button is disabled on purpose.
+
+
+## Why I built this
+
+I wanted to understand how a real online store feels from the shopper side, every click from browsing to the cart, before building stores for clients at Orbixedge.
 
 ## Features
 
@@ -93,5 +100,10 @@ MIT. See the `LICENSE` file.
 
 ---
 
+**More of my work:** [Orbixedge CRM](https://orbixedge.com/products/crm) · [ShopEase](https://github.com/devrajraisal/react-ecommerce-platform) · [JobTrail](https://github.com/devrajraisal/job-application-tracker) · [CampaignHQ](https://github.com/devrajraisal/campaignhq) · [TaskFlow](https://github.com/devrajraisal/kanban-task-manager) · [WeatherNow](https://github.com/devrajraisal/weather-dashboard-react)
+
+---
+
 **Built by [Devraj Raisal](https://devrajraisal.dev)** — Frontend Developer & React Specialist
 [LinkedIn](https://www.linkedin.com/in/devraj-raisal-208b53288) · [GitHub](https://github.com/devrajraisal) · [Portfolio](https://devrajraisal.dev)
+
